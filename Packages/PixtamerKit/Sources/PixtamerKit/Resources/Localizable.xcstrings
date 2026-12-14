@@ -1,8 +1,26 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "%@ already existed, so a number was added." : {},
-    "%@ appeared while exporting, so a number was added." : {},
+    "%@ already existed, so a number was added." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 已存在，因此已添加编号。"
+          }
+        }
+      }
+    },
+    "%@ appeared while exporting, so a number was added." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出期间出现了 %@，因此已添加编号。"
+          }
+        }
+      }
+    },
     "%@ can’t exceed %@ px for %@." : {
       "localizations" : {
         "en" : {
@@ -10,18 +28,105 @@
             "state" : "new",
             "value" : "%1$@ can’t exceed %2$@ px for %3$@."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "对于 %3$@，%1$@ 不能超过 %2$@ px。"
+          }
         }
       }
     },
-    "%@ changed after it was added. Remove it and add it again." : {},
-    "%@ copy" : {},
-    "%@ could not be re-opened after writing." : {},
-    "%@ could not be read. It may be damaged or no longer accessible." : {},
-    "%@ encoder could not write this image." : {},
-    "%@ encoding isn’t available in this build." : {},
-    "%@ encoding isn’t available on this Mac." : {},
-    "%@ export isn’t available on this Mac. Choose another format." : {},
-    "%@ export removes metadata in this version." : {},
+    "%@ changed after it was added. Remove it and add it again." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 在添加后发生了更改。请将其移除后重新添加。"
+          }
+        }
+      }
+    },
+    "%@ copy" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 副本"
+          }
+        }
+      }
+    },
+    "%@ could not be re-opened after writing." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写入后无法重新打开 %@。"
+          }
+        }
+      }
+    },
+    "%@ could not be read. It may be damaged or no longer accessible." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法读取 %@。文件可能已损坏或不再可访问。"
+          }
+        }
+      }
+    },
+    "%@ encoder could not write this image." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 编码器无法写入此图片。"
+          }
+        }
+      }
+    },
+    "%@ encoding isn’t available in this build." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此版本不支持 %@ 编码。"
+          }
+        }
+      }
+    },
+    "%@ encoding isn’t available on this Mac." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此 Mac 不支持 %@ 编码。"
+          }
+        }
+      }
+    },
+    "%@ export isn’t available on this Mac. Choose another format." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此 Mac 不支持导出 %@，请另选格式。"
+          }
+        }
+      }
+    },
+    "%@ export removes metadata in this version." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此版本中，导出 %@ 会移除元数据。"
+          }
+        }
+      }
+    },
     "%@ has unexpected dimensions %@×%@; expected %@." : {
       "localizations" : {
         "en" : {
@@ -29,13 +134,55 @@
             "state" : "new",
             "value" : "%1$@ has unexpected dimensions %2$@×%3$@; expected %4$@."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ 的尺寸异常，实际为 %2$@×%3$@，预期为 %4$@。"
+          }
         }
       }
     },
-    "%@ images are not supported." : {},
-    "%@ is a source image, so a number was added to avoid replacing it." : {},
-    "%@ must be at least 1 px." : {},
-    "%@ px" : {},
+    "%@ images are not supported." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不支持 %@ 图片。"
+          }
+        }
+      }
+    },
+    "%@ is a source image, so a number was added to avoid replacing it." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 是原始图片，为避免替换原图已添加编号。"
+          }
+        }
+      }
+    },
+    "%@ must be at least 1 px." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 必须至少为 1 px。"
+          }
+        }
+      }
+    },
+    "%@ px" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ px"
+          }
+        }
+      }
+    },
     "%@ supports up to %@ px on each side; this output would be %@." : {
       "localizations" : {
         "en" : {
@@ -43,10 +190,25 @@
             "state" : "new",
             "value" : "%1$@ supports up to %2$@ px on each side; this output would be %3$@."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ 单边最高支持 %2$@ px，而此输出将为 %3$@。"
+          }
         }
       }
     },
-    "%@ was moved or deleted after it was added." : {},
+    "%@ was moved or deleted after it was added." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 在添加后已被移动或删除。"
+          }
+        }
+      }
+    },
     "%@ was written as %@ instead of %@." : {
       "localizations" : {
         "en" : {
@@ -54,10 +216,25 @@
             "state" : "new",
             "value" : "%1$@ was written as %2$@ instead of %3$@."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ 已写入为 %2$@，而非 %3$@。"
+          }
         }
       }
     },
-    "%@ was written but could not be decoded." : {},
+    "%@ was written but could not be decoded." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 已写入但无法解码。"
+          }
+        }
+      }
+    },
     "%@w skipped: source is only %@ px wide and upscaling is off." : {
       "localizations" : {
         "en" : {
@@ -65,26 +242,147 @@
             "state" : "new",
             "value" : "%1$@w skipped: source is only %2$@ px wide and upscaling is off."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已跳过 %1$@w：原图宽度仅为 %2$@ px，且未开启放大。"
+          }
         }
       }
     },
-    "A preset with this name already exists." : {},
-    "Add at least one width." : {},
-    "Add suffix" : {},
-    "Another image in this batch also produces %@, so a number was added." : {},
-    "By format (webp/)" : {},
-    "By width (960w/)" : {},
-    "Choose a folder each session" : {},
-    "Contains %@ frames. Only the first frame is exported." : {},
-    "Could not prepare pixels for WebP encoding." : {},
-    "Couldn’t create the folder “%@”. Check that the destination is writable." : {},
-    "Couldn’t find a free name for %@." : {},
+    "A preset with this name already exists." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已存在同名的预设。"
+          }
+        }
+      }
+    },
+    "Add at least one width." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请至少添加一个宽度。"
+          }
+        }
+      }
+    },
+    "Add suffix" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加后缀"
+          }
+        }
+      }
+    },
+    "an unknown type" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未知类型"
+          }
+        }
+      }
+    },
+    "Another image in this batch also produces %@, so a number was added." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此批处理中的另一张图片也会生成 %@，因此已添加编号。"
+          }
+        }
+      }
+    },
+    "By format (webp/)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按格式分类 (webp/)"
+          }
+        }
+      }
+    },
+    "By width (960w/)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按宽度分类 (960w/)"
+          }
+        }
+      }
+    },
+    "Choose a folder each session" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每次启动时选择文件夹"
+          }
+        }
+      }
+    },
+    "Contains %@ frames. Only the first frame is exported." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "包含 %@ 帧，仅导出第一帧。"
+          }
+        }
+      }
+    },
+    "Could not prepare pixels for WebP encoding." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法为 WebP 编码准备像素数据。"
+          }
+        }
+      }
+    },
+    "Couldn’t create the folder “%@”. Check that the destination is writable." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法创建文件夹“%@”。请检查目标位置是否可写入。"
+          }
+        }
+      }
+    },
+    "Couldn’t find a free name for %@." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法为 %@ 找到可用的文件名。"
+          }
+        }
+      }
+    },
     "Couldn’t save %@: %@." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
             "value" : "Couldn’t save %1$@: %2$@."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法保存 %1$@：%2$@。"
           }
         }
       }
@@ -96,19 +394,136 @@
             "state" : "new",
             "value" : "Couldn’t write %1$@: %2$@."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法写入 %1$@：%2$@。"
+          }
         }
       }
     },
-    "Custom name" : {},
-    "Dark" : {},
-    "Duplicate widths are exported once." : {},
-    "Enter a name." : {},
-    "Enter a subfolder name." : {},
-    "Enter a template, for example {name}-{width}w." : {},
-    "Exact size" : {},
-    "Existing files with the same name are replaced. Source images are never replaced." : {},
-    "Fit %@ px tall" : {},
-    "Fit %@ px wide" : {},
+    "crop" : {
+      "comment" : "Used in a short recipe summary, e.g. \"1200×800 crop\".",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "裁剪"
+          }
+        }
+      }
+    },
+    "Custom name" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自定义名称"
+          }
+        }
+      }
+    },
+    "Dark" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "深色"
+          }
+        }
+      }
+    },
+    "Duplicate widths are exported once." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重复的宽度仅导出一次。"
+          }
+        }
+      }
+    },
+    "Enter a name." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请输入名称。"
+          }
+        }
+      }
+    },
+    "Enter a subfolder name." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请输入子文件夹名称。"
+          }
+        }
+      }
+    },
+    "Enter a template, for example {name}-{width}w." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请输入模板，例如 {name}-{width}w。"
+          }
+        }
+      }
+    },
+    "error %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "错误 %@"
+          }
+        }
+      }
+    },
+    "Exact size" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "精确尺寸"
+          }
+        }
+      }
+    },
+    "Existing files with the same name are replaced. Source images are never replaced." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将替换现有的同名文件。原始图片绝不会被替换。"
+          }
+        }
+      }
+    },
+    "Fit %@ px tall" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "适应 %@ px 高度"
+          }
+        }
+      }
+    },
+    "Fit %@ px wide" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "适应 %@ px 宽度"
+          }
+        }
+      }
+    },
     "Fit %@×%@" : {
       "localizations" : {
         "en" : {
@@ -116,63 +531,556 @@
             "state" : "new",
             "value" : "Fit %1$@×%2$@"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "适应 %1$@×%2$@"
+          }
         }
       }
     },
-    "Fit within" : {},
-    "Height" : {},
-    "If a file with the same name exists, a number is added, e.g. photo-1.webp." : {},
-    "If a file with the same name exists, that output is skipped and reported." : {},
-    "Images with a different shape will be stretched." : {},
-    "Include {width} so each width gets its own file name." : {},
-    "Invalid WebP settings." : {},
-    "Invalid output size %@." : {},
-    "Keep all metadata" : {},
-    "Keep both (add number)" : {},
-    "Keep, remove GPS location" : {},
-    "Keeps EXIF, IPTC and GPS location data. Location can reveal where a photo was taken." : {},
-    "Keeps camera, copyright and caption data. Removes the GPS block." : {},
-    "Light" : {},
-    "Lossless. Keeps transparency. Large for photos." : {},
-    "Lossy or lossless. Keeps transparency. Widely supported by browsers." : {},
-    "Lossy. Best for photos. Transparent areas are filled with white." : {},
-    "Lossy. Keeps transparency. Often smallest, slower to encode, newer browsers only." : {},
-    "Maximum height" : {},
-    "Maximum width" : {},
-    "Multiple widths" : {},
-    "No encoder in this build." : {},
-    "No maximum set, so images keep their original size." : {},
-    "No widths" : {},
-    "None" : {},
-    "Not an image file." : {},
-    "Not enough memory to encode this image as WebP." : {},
-    "Not enough memory to render a %@ image." : {},
-    "Original name" : {},
-    "Original size" : {},
-    "Output format, e.g. webp" : {},
-    "Output height in pixels" : {},
-    "Output width in pixels" : {},
-    "Pixtamer does not have permission to read this file." : {},
-    "Position in the batch, zero-padded" : {},
-    "Presets were saved by a newer Pixtamer (format %lld). Changes won’t be saved in this version." : {},
-    "Probe encode failed: %@" : {},
-    "Probe image could not be created." : {},
-    "Probe output did not decode correctly." : {},
-    "Probe output lost transparency." : {},
-    "Product Images — JPEG 1200px" : {},
-    "Quality must be between 1 and 100." : {},
-    "Refused to replace the source image %@." : {},
-    "Remember the last export folder" : {},
-    "Remove metadata" : {},
-    "Removes camera, copyright and GPS data. Smallest files; recommended for the web." : {},
-    "Rendering the resized image failed." : {},
-    "Replace existing file" : {},
-    "Replaces an existing file." : {},
-    "Responsive — 480/960/1440px" : {},
-    "Skip" : {
-      "comment" : "Choice for what to do when a file already exists."
+    "Fit within" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "适应尺寸"
+          }
+        }
+      }
     },
-    "Skipped: %@ already exists." : {},
+    "Height" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高度"
+          }
+        }
+      }
+    },
+    "If a file with the same name exists, a number is added, e.g. photo-1.webp." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "若存在同名文件，则添加编号，例如 photo-1.webp。"
+          }
+        }
+      }
+    },
+    "If a file with the same name exists, that output is skipped and reported." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "若存在同名文件，则跳过该输出并报告。"
+          }
+        }
+      }
+    },
+    "Images with a different shape will be stretched." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "比例不同的图片将被拉伸。"
+          }
+        }
+      }
+    },
+    "Include {width} so each width gets its own file name." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请包含 {width}，以便每种宽度拥有独立的文件名。"
+          }
+        }
+      }
+    },
+    "Invalid output size %@." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无效的输出尺寸 %@。"
+          }
+        }
+      }
+    },
+    "Invalid WebP settings." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无效的 WebP 设置。"
+          }
+        }
+      }
+    },
+    "Keep all metadata" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保留所有元数据"
+          }
+        }
+      }
+    },
+    "Keep both (add number)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保留两者（添加编号）"
+          }
+        }
+      }
+    },
+    "Keep, remove GPS location" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保留元数据，仅移除 GPS 位置"
+          }
+        }
+      }
+    },
+    "Keeps camera, copyright and caption data. Removes the GPS block." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保留相机、版权和说明信息，仅移除 GPS 位置数据。"
+          }
+        }
+      }
+    },
+    "Keeps EXIF, IPTC and GPS location data. Location can reveal where a photo was taken." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保留 EXIF、IPTC 和 GPS 位置数据。位置信息可能会暴露照片的拍摄地点。"
+          }
+        }
+      }
+    },
+    "libwebp %@ (bundled)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "libwebp %@（内置）"
+          }
+        }
+      }
+    },
+    "Light" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浅色"
+          }
+        }
+      }
+    },
+    "Lossless. Keeps transparency. Large for photos." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无损，保留透明度。照片体积较大。"
+          }
+        }
+      }
+    },
+    "Lossy or lossless. Keeps transparency. Widely supported by browsers." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支持有损或无损，保留透明度，浏览器广泛支持。"
+          }
+        }
+      }
+    },
+    "Lossy. Best for photos. Transparent areas are filled with white." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有损，最适合照片。透明区域将填充为白色。"
+          }
+        }
+      }
+    },
+    "Lossy. Keeps transparency. Often smallest, slower to encode, newer browsers only." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有损，保留透明度。体积通常最小，编码较慢，仅支持较新浏览器。"
+          }
+        }
+      }
+    },
+    "Maximum height" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大高度"
+          }
+        }
+      }
+    },
+    "Maximum width" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大宽度"
+          }
+        }
+      }
+    },
+    "Multiple widths" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "多种宽度"
+          }
+        }
+      }
+    },
+    "No encoder in this build." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此版本未包含编码器。"
+          }
+        }
+      }
+    },
+    "No maximum set, so images keep their original size." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未设置上限，图片将保持原始尺寸。"
+          }
+        }
+      }
+    },
+    "No widths" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无宽度"
+          }
+        }
+      }
+    },
+    "None" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无"
+          }
+        }
+      }
+    },
+    "Not an image file." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不是图片文件。"
+          }
+        }
+      }
+    },
+    "Not enough memory to encode this image as WebP." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内存不足，无法将此图片编码为 WebP。"
+          }
+        }
+      }
+    },
+    "Not enough memory to render a %@ image." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内存不足，无法渲染 %@ 图片。"
+          }
+        }
+      }
+    },
+    "Original name" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原始文件名"
+          }
+        }
+      }
+    },
+    "Original size" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原始尺寸"
+          }
+        }
+      }
+    },
+    "Output format, e.g. webp" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "输出格式，例如 webp"
+          }
+        }
+      }
+    },
+    "Output height in pixels" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "输出高度（像素）"
+          }
+        }
+      }
+    },
+    "Output width in pixels" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "输出宽度（像素）"
+          }
+        }
+      }
+    },
+    "permission denied" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "权限不足"
+          }
+        }
+      }
+    },
+    "Pixtamer does not have permission to read this file." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixtamer 没有读取此文件的权限。"
+          }
+        }
+      }
+    },
+    "Position in the batch, zero-padded" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "批处理中的序号（前导补零）"
+          }
+        }
+      }
+    },
+    "Presets were saved by a newer Pixtamer (format %lld). Changes won’t be saved in this version." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预设由较新版本的 Pixtamer 保存（格式 %lld）。此版本不会保存所做的更改。"
+          }
+        }
+      }
+    },
+    "Probe encode failed: %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "探测编码失败：%@"
+          }
+        }
+      }
+    },
+    "Probe image could not be created." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法创建探测图片。"
+          }
+        }
+      }
+    },
+    "Probe output did not decode correctly." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "探测输出未能正确解码。"
+          }
+        }
+      }
+    },
+    "Probe output lost transparency." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "探测输出丢失了透明度。"
+          }
+        }
+      }
+    },
+    "Product Images — JPEG 1200px" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "商品图片 — JPEG 1200px"
+          }
+        }
+      }
+    },
+    "Quality must be between 1 and 100." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "质量必须介于 1 到 100 之间。"
+          }
+        }
+      }
+    },
+    "Refused to replace the source image %@." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已拒绝替换原始图片 %@。"
+          }
+        }
+      }
+    },
+    "Remember the last export folder" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "记住上次的导出文件夹"
+          }
+        }
+      }
+    },
+    "Remove metadata" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移除元数据"
+          }
+        }
+      }
+    },
+    "Removes camera, copyright and GPS data. Smallest files; recommended for the web." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移除相机、版权和 GPS 数据。文件体积最小，推荐用于网页。"
+          }
+        }
+      }
+    },
+    "Rendering the resized image failed." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "渲染调整大小后的图片失败。"
+          }
+        }
+      }
+    },
+    "Replace existing file" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "替换现有文件"
+          }
+        }
+      }
+    },
+    "Replaces an existing file." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "替换现有文件。"
+          }
+        }
+      }
+    },
+    "Responsive — 480/960/1440px" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "响应式 — 480/960/1440px"
+          }
+        }
+      }
+    },
+    "Skip" : {
+      "comment" : "Choice for what to do when a file already exists.",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跳过"
+          }
+        }
+      }
+    },
+    "Skipped: %@ already exists." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已跳过：%@ 已存在。"
+          }
+        }
+      }
+    },
     "Skipped: source %@ is smaller than %@ and upscaling is off." : {
       "localizations" : {
         "en" : {
@@ -180,28 +1088,236 @@
             "state" : "new",
             "value" : "Skipped: source %1$@ is smaller than %2$@ and upscaling is off."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已跳过：原图 %1$@ 小于 %2$@，且未开启放大。"
+          }
         }
       }
     },
-    "Source file name without extension" : {},
-    "Subfolder name must be a single folder name without / or :." : {},
-    "Suffix can’t contain / or :." : {},
-    "Suffix is empty, so names match the originals." : {},
-    "System" : {},
-    "Template" : {},
-    "Templates can’t contain / : or \\. Use the Subfolder option to organise files." : {},
-    "The bundled WebP encoder failed to initialise." : {},
-    "The file could not be read as an image. It may be damaged." : {},
-    "The file is empty." : {},
-    "The file may be incomplete or damaged. Check the output before using it." : {},
-    "The file no longer exists." : {},
-    "The image data could not be decoded. The file may be damaged." : {},
-    "The image reports no usable pixel dimensions." : {},
-    "The preset file was damaged and was moved aside as %@. Starter presets were restored." : {},
-    "The preset file was damaged. Starter presets were restored." : {},
-    "This version of macOS can’t read %@, so outputs can’t be verified." : {},
-    "This version of macOS can’t write %@." : {},
-    "Unbalanced braces in template." : {},
+    "Source file name without extension" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不含扩展名的源文件名"
+          }
+        }
+      }
+    },
+    "stretch" : {
+      "comment" : "Used in a short recipe summary, e.g. \"1200×800 stretch\".",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拉伸"
+          }
+        }
+      }
+    },
+    "Subfolder name must be a single folder name without / or :." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "子文件夹名称必须为单个文件夹名，且不能包含 / 或 :。"
+          }
+        }
+      }
+    },
+    "Suffix can’t contain / or :." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "后缀不能包含 / 或 :。"
+          }
+        }
+      }
+    },
+    "Suffix is empty, so names match the originals." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "后缀为空，文件名将与原图一致。"
+          }
+        }
+      }
+    },
+    "System" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟随系统"
+          }
+        }
+      }
+    },
+    "Template" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模板"
+          }
+        }
+      }
+    },
+    "Templates can’t contain / : or \\. Use the Subfolder option to organise files." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模板不能包含 /、: 或 \\。请使用“子文件夹”选项来整理文件。"
+          }
+        }
+      }
+    },
+    "The bundled WebP encoder failed to initialise." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内置 WebP 编码器初始化失败。"
+          }
+        }
+      }
+    },
+    "the disk is full" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "磁盘空间已满"
+          }
+        }
+      }
+    },
+    "The file could not be read as an image. It may be damaged." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法将此文件作为图片读取，文件可能已损坏。"
+          }
+        }
+      }
+    },
+    "The file is empty." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件为空。"
+          }
+        }
+      }
+    },
+    "The file may be incomplete or damaged. Check the output before using it." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件可能不完整或已损坏。使用前请先检查输出。"
+          }
+        }
+      }
+    },
+    "The file no longer exists." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件已不存在。"
+          }
+        }
+      }
+    },
+    "The image data could not be decoded. The file may be damaged." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法解码图片数据，文件可能已损坏。"
+          }
+        }
+      }
+    },
+    "The image reports no usable pixel dimensions." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "图片未提供有效的像素尺寸。"
+          }
+        }
+      }
+    },
+    "The preset file was damaged and was moved aside as %@. Starter presets were restored." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预设文件已损坏，已移至 %@。已恢复初始预设。"
+          }
+        }
+      }
+    },
+    "The preset file was damaged. Starter presets were restored." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预设文件已损坏，已恢复初始预设。"
+          }
+        }
+      }
+    },
+    "the volume is read-only" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "宗卷为只读"
+          }
+        }
+      }
+    },
+    "This version of macOS can’t read %@, so outputs can’t be verified." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此版本的 macOS 无法读取 %@，因此无法验证输出。"
+          }
+        }
+      }
+    },
+    "This version of macOS can’t write %@." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此版本的 macOS 无法写入 %@。"
+          }
+        }
+      }
+    },
+    "Unbalanced braces in template." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模板中的大括号未成对闭合。"
+          }
+        }
+      }
+    },
     "Unknown token %@. Available: %@" : {
       "localizations" : {
         "en" : {
@@ -209,30 +1325,105 @@
             "state" : "new",
             "value" : "Unknown token %1$@. Available: %2$@"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未知变量 %1$@。可用变量：%2$@"
+          }
         }
       }
     },
-    "Use %@ characters or fewer." : {},
-    "Verified by encode/decode probe." : {},
-    "Web — WebP 1600px" : {},
-    "WebP encoding failed (libwebp error %@)." : {},
-    "WebP lossless" : {},
-    "WebP supports images up to %@ px on each side." : {},
-    "Width" : {},
-    "Width %@" : {},
-    "Without {name} or {index}, outputs from different images share a name and get numbered." : {},
-    "an unknown type" : {},
-    "crop" : {
-      "comment" : "Used in a short recipe summary, e.g. \"1200×800 crop\"."
+    "Use %@ characters or fewer." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请使用不超过 %@ 个字符。"
+          }
+        }
+      }
     },
-    "error %@" : {},
-    "libwebp %@ (bundled)" : {},
-    "permission denied" : {},
-    "stretch" : {
-      "comment" : "Used in a short recipe summary, e.g. \"1200×800 stretch\"."
+    "Verified by encode/decode probe." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已通过编解码探测验证。"
+          }
+        }
+      }
     },
-    "the disk is full" : {},
-    "the volume is read-only" : {}
+    "Web — WebP 1600px" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "网页 — WebP 1600px"
+          }
+        }
+      }
+    },
+    "WebP encoding failed (libwebp error %@)." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebP 编码失败（libwebp 错误 %@）。"
+          }
+        }
+      }
+    },
+    "WebP lossless" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebP 无损"
+          }
+        }
+      }
+    },
+    "WebP supports images up to %@ px on each side." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebP 单边最高支持 %@ px 的图片。"
+          }
+        }
+      }
+    },
+    "Width" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "宽度"
+          }
+        }
+      }
+    },
+    "Width %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "宽度 %@"
+          }
+        }
+      }
+    },
+    "Without {name} or {index}, outputs from different images share a name and get numbered." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "若不包含 {name} 或 {index}，不同图片的输出将重名并自动添加编号。"
+          }
+        }
+      }
+    }
   },
   "version" : "1.0"
 }

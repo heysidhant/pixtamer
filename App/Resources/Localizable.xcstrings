@@ -1,27 +1,88 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    " (cancelled)" : {},
-    " · Last used %@" : {},
-    "%@ (edited)" : {},
-    "%@ already in the queue." : {},
-    "%@ couldn’t be added" : {},
-    "%@ export always removes metadata in this version. Colours are converted to sRGB." : {},
-    "%@ export isn’t available on this Mac." : {},
-    "%@ ignored." : {},
-    "%@ in pixels" : {},
-    "%@ isn’t available" : {},
-    "%@ saved. Originals of %@ compared with every file written." : {
+    " · Last used %@" : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$@ saved. Originals of %2$@ compared with every file written."
+            "state" : "translated",
+            "value" : " · 上次使用：%@"
           }
         }
       }
     },
-    "%@ will be skipped because the source is too small." : {},
+    " (cancelled)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "（已取消）"
+          }
+        }
+      }
+    },
+    "-web" : {
+      "shouldTranslate" : false
+    },
+    ", %lld failed" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "，%lld 项失败"
+          }
+        }
+      }
+    },
+    "…" : {
+      "shouldTranslate" : false
+    },
+    "“%@” exports %@, which this Mac can’t write. Its other settings were applied; choose another format." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "“%1$@” exports %2$@, which this Mac can’t write. Its other settings were applied; choose another format."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%1$@”的导出格式为 %2$@，此 Mac 无法写入。已应用其他设置，请另选格式。"
+          }
+        }
+      }
+    },
+    "“%@” isn’t a width between 1 and %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "“%1$@” isn’t a width between 1 and %2$@."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%1$@”不是 1 到 %2$@ 之间的有效宽度。"
+          }
+        }
+      }
+    },
+    "{name}-{width}w" : {
+      "shouldTranslate" : false
+    },
+    "%@ — %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ — %2$@"
+          }
+        }
+      },
+      "shouldTranslate" : false
+    },
     "%@ · %@ · %@" : {
       "localizations" : {
         "en" : {
@@ -40,19 +101,24 @@
             "state" : "new",
             "value" : "%1$@ · %2$@, %3$lld skipped"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$@，已跳过 %3$lld 项"
+          }
         }
       }
     },
-    "%@ — %@" : {
+    "%@ (edited)" : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$@ — %2$@"
+            "state" : "translated",
+            "value" : "%@（已编辑）"
           }
         }
-      },
-      "shouldTranslate" : false
+      }
     },
     "%@ → %@" : {
       "localizations" : {
@@ -65,9 +131,112 @@
       },
       "shouldTranslate" : false
     },
-    "%@%% larger" : {},
-    "%@%% smaller" : {},
-    "%@, web-safe" : {},
+    "%@ already in the queue." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 已在队列中。"
+          }
+        }
+      }
+    },
+    "%@ couldn’t be added" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法添加 %@"
+          }
+        }
+      }
+    },
+    "%@ export always removes metadata in this version. Colours are converted to sRGB." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此版本中，导出 %@ 始终会移除元数据，并将色彩转换为 sRGB。"
+          }
+        }
+      }
+    },
+    "%@ export isn’t available on this Mac." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此 Mac 不支持导出 %@。"
+          }
+        }
+      }
+    },
+    "%@ ignored." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已忽略 %@。"
+          }
+        }
+      }
+    },
+    "%@ in pixels" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@（像素）"
+          }
+        }
+      }
+    },
+    "%@ isn’t available" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 不可用"
+          }
+        }
+      }
+    },
+    "%@ saved. Originals of %@ compared with every file written." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ saved. Originals of %2$@ compared with every file written."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已节省 %1$@。原图共 %2$@，与所有写入文件对比。"
+          }
+        }
+      }
+    },
+    "%@ will be skipped because the source is too small." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "由于原图尺寸过小，将跳过 %@。"
+          }
+        }
+      }
+    },
+    "%@, web-safe" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@，网页安全"
+          }
+        }
+      }
+    },
     "%@: %@" : {
       "localizations" : {
         "en" : {
@@ -79,6 +248,26 @@
       },
       "shouldTranslate" : false
     },
+    "%@%% larger" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "增大 %@%%"
+          }
+        }
+      }
+    },
+    "%@%% smaller" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "减小 %@%%"
+          }
+        }
+      }
+    },
     "%lld" : {
       "shouldTranslate" : false
     },
@@ -88,6 +277,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "%1$lld by %2$lld pixels"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld × %2$lld 像素"
           }
         }
       }
@@ -111,10 +306,25 @@
               }
             }
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 个现有文件"
+          }
         }
       }
     },
-    "%lld exported" : {},
+    "%lld exported" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已导出 %lld 项"
+          }
+        }
+      }
+    },
     "%lld exported images" : {
       "localizations" : {
         "en" : {
@@ -134,10 +344,25 @@
               }
             }
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 张已导出图片"
+          }
         }
       }
     },
-    "%lld failed" : {},
+    "%lld failed" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 项失败"
+          }
+        }
+      }
+    },
     "%lld files" : {
       "localizations" : {
         "en" : {
@@ -156,6 +381,12 @@
                 }
               }
             }
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 个文件"
           }
         }
       }
@@ -179,6 +410,12 @@
               }
             }
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 张图片"
+          }
         }
       }
     },
@@ -201,6 +438,12 @@
               }
             }
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 个非图片文件"
+          }
         }
       }
     },
@@ -210,6 +453,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "%1$lld of %2$lld"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld / %2$lld"
           }
         }
       }
@@ -221,6 +470,12 @@
             "state" : "new",
             "value" : "%1$lld of %2$lld failed: %3$@"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld / %2$lld 失败：%3$@"
+          }
         }
       }
     },
@@ -230,6 +485,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "%1$lld of %2$lld files"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld / %2$lld 个文件"
           }
         }
       }
@@ -253,10 +514,25 @@
               }
             }
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 个输出文件"
+          }
         }
       }
     },
-    "%lld px" : {},
+    "%lld px" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld px"
+          }
+        }
+      }
+    },
     "%lld sizes" : {
       "localizations" : {
         "en" : {
@@ -276,32 +552,181 @@
               }
             }
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 种尺寸"
+          }
         }
       }
     },
-    ", %lld failed" : {},
-    "-web" : {
+    "•" : {
       "shouldTranslate" : false
+    },
+    "⌘Y or Space" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘Y 或空格键"
+          }
+        }
+      }
+    },
+    "16-bit and HDR images are exported as 8-bit." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "16 位和 HDR 图片将导出为 8 位。"
+          }
+        }
+      }
     },
     "100%" : {
       "shouldTranslate" : false
     },
-    "16-bit and HDR images are exported as 8-bit." : {},
-    "AVIF export appears only when this Mac’s system encoder passes a test at launch." : {},
-    "Actual output from the last export" : {},
-    "Add" : {},
-    "Add Folder" : {},
-    "Add Folder…" : {},
-    "Add Images" : {},
-    "Add Images…" : {},
-    "Add every image in a folder (⇧⌘O)" : {},
-    "Add folder" : {},
-    "Add image files (⌘O)" : {},
-    "Add images" : {},
-    "Add images to export." : {},
-    "Add images to preview file names." : {},
-    "Add width" : {},
-    "Added %@." : {},
+    "Actual output from the last export" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上次导出的实际结果"
+          }
+        }
+      }
+    },
+    "Add" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加"
+          }
+        }
+      }
+    },
+    "Add every image in a folder (⇧⌘O)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加文件夹中的所有图片 (⇧⌘O)"
+          }
+        }
+      }
+    },
+    "Add folder" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加文件夹"
+          }
+        }
+      }
+    },
+    "Add Folder" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加文件夹"
+          }
+        }
+      }
+    },
+    "Add Folder…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加文件夹…"
+          }
+        }
+      }
+    },
+    "Add image files (⌘O)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加图片文件 (⌘O)"
+          }
+        }
+      }
+    },
+    "Add images" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加图片"
+          }
+        }
+      }
+    },
+    "Add Images" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加图片"
+          }
+        }
+      }
+    },
+    "Add images to export." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请先添加要导出的图片。"
+          }
+        }
+      }
+    },
+    "Add images to preview file names." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加图片以预览文件名。"
+          }
+        }
+      }
+    },
+    "Add Images…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加图片…"
+          }
+        }
+      }
+    },
+    "Add width" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加宽度"
+          }
+        }
+      }
+    },
+    "Added %@." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已添加 %@。"
+          }
+        }
+      }
+    },
     "Added %@. %@ couldn’t be added." : {
       "localizations" : {
         "en" : {
@@ -309,63 +734,536 @@
             "state" : "new",
             "value" : "Added %1$@. %2$@ couldn’t be added."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已添加 %1$@。无法添加 %2$@。"
+          }
         }
       }
     },
-    "Allowed" : {},
-    "An export is already running." : {},
-    "Animated GIFs: only the first frame is exported. RAW, PSD, PDF and HDR workflows are not supported." : {},
-    "Appearance" : {},
-    "Applied" : {},
-    "Apply Defaults to Batch" : {},
-    "Apply preset. Current: %@" : {},
-    "Apply to Batch" : {},
-    "Available" : {},
-    "Batch" : {},
-    "Batch image optimisation for the web." : {},
-    "Batch, Presets, Recent Exports, Settings" : {},
-    "Cancel" : {},
-    "Cancelled" : {},
-    "Cancelling…" : {},
-    "Change" : {},
-    "Check" : {
-      "comment" : "Queue status: the image has a warning and should be checked. Not a verb command."
+    "Allowed" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "允许"
+          }
+        }
+      }
     },
-    "Checking available formats…" : {},
-    "Choose" : {},
-    "Choose Export Folder" : {},
-    "Choose Export Folder…" : {},
-    "Choose export folder" : {},
-    "Choose where exported files are saved" : {},
-    "Choose…" : {},
-    "Clear History" : {},
-    "Clear History…" : {},
-    "Clear Queue" : {},
-    "Clear export history?" : {},
-    "Clear queue" : {},
-    "Common" : {},
-    "Convert, compress, resize and rename hundreds of images in one batch." : {},
-    "Copied" : {},
-    "Copy Diagnostics" : {},
-    "Copy List" : {},
-    "Copy this into a bug report. It lists versions, format support and error codes. It contains no images and no full file paths." : {},
-    "Custom settings" : {},
-    "Date" : {},
-    "Default export settings, export folder behaviour, import and appearance options are reset. Presets, the current batch and exported files are not affected." : {},
-    "Defaults for New Batches" : {},
-    "Delete Preset" : {},
-    "Delete or ⌘⌫" : {},
-    "Delete preset" : {},
-    "Delete “%@”?" : {},
-    "Delete…" : {},
-    "Destination" : {},
-    "Details (%lld files)" : {},
-    "Diagnostics" : {},
-    "Dimensions" : {},
-    "Dismiss" : {},
-    "Do not upscale" : {},
+    "An export is already running." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已有导出任务正在运行。"
+          }
+        }
+      }
+    },
+    "Animated GIFs: only the first frame is exported. RAW, PSD, PDF and HDR workflows are not supported." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "动态 GIF 仅导出第一帧。不支持 RAW、PSD、PDF 和 HDR 工作流。"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外观"
+          }
+        }
+      }
+    },
+    "Applied" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已应用"
+          }
+        }
+      }
+    },
+    "Apply Defaults to Batch" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将默认设置应用到批处理"
+          }
+        }
+      }
+    },
+    "Apply preset. Current: %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "应用预设。当前：%@"
+          }
+        }
+      }
+    },
+    "Apply to Batch" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "应用到批处理"
+          }
+        }
+      }
+    },
+    "Available" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可用"
+          }
+        }
+      }
+    },
+    "AVIF export appears only when this Mac’s system encoder passes a test at launch." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仅当此 Mac 的系统编码器在启动时通过测试后，才会显示 AVIF 导出选项。"
+          }
+        }
+      }
+    },
+    "Batch" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "批处理"
+          }
+        }
+      }
+    },
+    "Batch image optimisation for the web." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "面向网页的批量图片优化工具。"
+          }
+        }
+      }
+    },
+    "Batch, Presets, Recent Exports, Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "批处理、预设、最近导出、设置"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取消"
+          }
+        }
+      }
+    },
+    "Cancelled" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已取消"
+          }
+        }
+      }
+    },
+    "Cancelling…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在取消…"
+          }
+        }
+      }
+    },
+    "Change" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更改"
+          }
+        }
+      }
+    },
+    "Check" : {
+      "comment" : "Queue status: the image has a warning and should be checked. Not a verb command.",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "需检查"
+          }
+        }
+      }
+    },
+    "Checking available formats…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在检测可用格式…"
+          }
+        }
+      }
+    },
+    "Choose" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择"
+          }
+        }
+      }
+    },
+    "Choose export folder" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择导出文件夹"
+          }
+        }
+      }
+    },
+    "Choose Export Folder" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择导出文件夹"
+          }
+        }
+      }
+    },
+    "Choose Export Folder…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择导出文件夹…"
+          }
+        }
+      }
+    },
+    "Choose where exported files are saved" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择导出文件的保存位置"
+          }
+        }
+      }
+    },
+    "Choose…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择…"
+          }
+        }
+      }
+    },
+    "Clear export history?" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清除导出历史记录？"
+          }
+        }
+      }
+    },
+    "Clear History" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清除历史记录"
+          }
+        }
+      }
+    },
+    "Clear History…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清除历史记录…"
+          }
+        }
+      }
+    },
+    "Clear queue" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清空队列"
+          }
+        }
+      }
+    },
+    "Clear Queue" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清空队列"
+          }
+        }
+      }
+    },
+    "Common" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "常用"
+          }
+        }
+      }
+    },
+    "Convert, compress, resize and rename hundreds of images in one batch." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一次批量完成数百张图片的格式转换、压缩、调整大小与重命名。"
+          }
+        }
+      }
+    },
+    "Copied" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已拷贝"
+          }
+        }
+      }
+    },
+    "Copy Diagnostics" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拷贝诊断信息"
+          }
+        }
+      }
+    },
+    "Copy List" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拷贝列表"
+          }
+        }
+      }
+    },
+    "Copy this into a bug report. It lists versions, format support and error codes. It contains no images and no full file paths." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可将此信息粘贴至问题反馈中。内容包含版本号、格式支持情况和错误代码，不包含任何图片或完整文件路径。"
+          }
+        }
+      }
+    },
+    "Custom settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自定义设置"
+          }
+        }
+      }
+    },
+    "Date" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "日期"
+          }
+        }
+      }
+    },
+    "Default export settings, export folder behaviour, import and appearance options are reset. Presets, the current batch and exported files are not affected." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将还原默认导出设置、导出文件夹行为、导入和外观选项。预设、当前批处理及已导出文件不受影响。"
+          }
+        }
+      }
+    },
+    "Defaults for New Batches" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新建批处理的默认设置"
+          }
+        }
+      }
+    },
+    "Delete “%@”?" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除“%@”？"
+          }
+        }
+      }
+    },
+    "Delete or ⌘⌫" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete 或 ⌘⌫"
+          }
+        }
+      }
+    },
+    "Delete preset" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除预设"
+          }
+        }
+      }
+    },
+    "Delete Preset" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除预设"
+          }
+        }
+      }
+    },
+    "Delete…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除…"
+          }
+        }
+      }
+    },
+    "Destination" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "目标位置"
+          }
+        }
+      }
+    },
+    "Details (%lld files)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "详情（%lld 个文件）"
+          }
+        }
+      }
+    },
+    "Diagnostics" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "诊断信息"
+          }
+        }
+      }
+    },
+    "Dimensions" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "尺寸"
+          }
+        }
+      }
+    },
+    "Dismiss" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭"
+          }
+        }
+      }
+    },
+    "Do not upscale" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不放大"
+          }
+        }
+      }
+    },
     "Done" : {
-      "comment" : "Button that closes a sheet, and queue status for a finished image."
+      "comment" : "Button that closes a sheet, and queue status for a finished image.",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完成"
+          }
+        }
+      }
     },
     "Done (%lld of %lld)" : {
       "localizations" : {
@@ -374,39 +1272,325 @@
             "state" : "new",
             "value" : "Done (%1$lld of %2$lld)"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已完成（%1$lld / %2$lld）"
+          }
         }
       }
     },
-    "Drop images or folders here" : {},
-    "Drop zone. Drop images or folders, or use the Add buttons." : {},
-    "Duplicate" : {},
-    "Each image is exported once per width. Heights follow the aspect ratio." : {},
-    "Error" : {},
-    "Estimate Output" : {},
-    "Estimate with Current Settings" : {},
-    "Export %@ (⌘E)" : {},
-    "Export Folder" : {},
-    "Export available" : {},
-    "Export cancelled" : {},
-    "Export complete" : {},
-    "Export failed" : {},
-    "Export progress" : {},
-    "Export this image, or estimate the result with the current settings. Nothing is saved by estimating." : {},
-    "Exported" : {},
-    "Exported files are not affected." : {},
-    "Exported images are saved here. Originals are never changed." : {},
-    "Exported with problems" : {},
-    "Exporting" : {},
-    "Exporting…" : {},
-    "Failed" : {},
-    "File" : {},
-    "File Names" : {},
-    "File names" : {},
-    "Files" : {},
-    "Files in “%@” have the same names as new outputs. Source images are never replaced." : {},
-    "Files that are already finished are kept. The image being written now is discarded, so no incomplete files are left behind." : {},
-    "Fills the size and crops the overflow from the centre." : {},
-    "Finished exports appear here with their totals." : {},
+    "Drop images or folders here" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将图片或文件夹拖放到此处"
+          }
+        }
+      }
+    },
+    "Drop zone. Drop images or folders, or use the Add buttons." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拖放区域。拖放图片或文件夹，或使用添加按钮。"
+          }
+        }
+      }
+    },
+    "Duplicate" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制"
+          }
+        }
+      }
+    },
+    "e.g. 1280" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "例如 1280"
+          }
+        }
+      }
+    },
+    "Each image is exported once per width. Heights follow the aspect ratio." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每张图片会按各个宽度分别导出一次，高度按宽高比自动计算。"
+          }
+        }
+      }
+    },
+    "Error" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "错误"
+          }
+        }
+      }
+    },
+    "Estimate Output" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预估输出"
+          }
+        }
+      }
+    },
+    "Estimate with Current Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按当前设置预估"
+          }
+        }
+      }
+    },
+    "Export %@ (⌘E)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出 %@ (⌘E)"
+          }
+        }
+      }
+    },
+    "Export available" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支持导出"
+          }
+        }
+      }
+    },
+    "Export cancelled" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出已取消"
+          }
+        }
+      }
+    },
+    "Export complete" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出完成"
+          }
+        }
+      }
+    },
+    "Export failed" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出失败"
+          }
+        }
+      }
+    },
+    "Export Folder" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出文件夹"
+          }
+        }
+      }
+    },
+    "Export progress" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出进度"
+          }
+        }
+      }
+    },
+    "Export this image, or estimate the result with the current settings. Nothing is saved by estimating." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出此图片，或按当前设置预估结果。预估不会保存任何文件。"
+          }
+        }
+      }
+    },
+    "Exported" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已导出"
+          }
+        }
+      }
+    },
+    "Exported files are not affected." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已导出的文件不受影响。"
+          }
+        }
+      }
+    },
+    "Exported images are saved here. Originals are never changed." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出的图片会保存在此处，绝不修改原图。"
+          }
+        }
+      }
+    },
+    "Exported with problems" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出完成但存在问题"
+          }
+        }
+      }
+    },
+    "Exporting" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在导出"
+          }
+        }
+      }
+    },
+    "Exporting…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在导出…"
+          }
+        }
+      }
+    },
+    "Failed" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失败"
+          }
+        }
+      }
+    },
+    "File" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件"
+          }
+        }
+      }
+    },
+    "File names" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件名"
+          }
+        }
+      }
+    },
+    "File Names" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件名"
+          }
+        }
+      }
+    },
+    "Files" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件"
+          }
+        }
+      }
+    },
+    "Files in “%@” have the same names as new outputs. Source images are never replaced." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@”中存在与新输出同名的文件。原始图片绝不会被替换。"
+          }
+        }
+      }
+    },
+    "Files that are already finished are kept. The image being written now is discarded, so no incomplete files are left behind." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已完成的文件会被保留。正在写入的图片将被丢弃，不会残留不完整的文件。"
+          }
+        }
+      }
+    },
+    "Fills the size and crops the overflow from the centre." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "填满指定尺寸并从中心裁剪超出部分。"
+          }
+        }
+      }
+    },
+    "Finished exports appear here with their totals." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已完成的导出记录及其统计结果将显示在此处。"
+          }
+        }
+      }
+    },
     "Finished in %@ · %@" : {
       "localizations" : {
         "en" : {
@@ -414,198 +1598,1848 @@
             "state" : "new",
             "value" : "Finished in %1$@ · %2$@"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "耗时 %1$@ · %2$@"
+          }
         }
       }
     },
-    "Finishing the files already being written. Nothing incomplete is kept." : {},
+    "Finishing the files already being written. Nothing incomplete is kept." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在处理已开始写入的文件，不会保留不完整的文件。"
+          }
+        }
+      }
+    },
     "Fit" : {
-      "comment" : "Zoom option: fit the image to the window."
+      "comment" : "Zoom option: fit the image to the window.",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "适合窗口"
+          }
+        }
+      }
     },
-    "Fit the window, or show actual pixels (large images are limited to %lld px)" : {},
-    "Folder" : {},
-    "Format" : {},
-    "Format detection has not finished yet." : {},
-    "Formats on This Mac" : {},
-    "From %@" : {},
-    "Height" : {},
-    "Hide Export Settings" : {},
-    "Higher keeps more detail. The size saved depends on each image." : {},
-    "If a file exists" : {},
-    "Ignored %@." : {},
-    "Image queue" : {},
-    "Images are processed on this Mac. Pixtamer has no account, no analytics and no network access (the app is sandboxed without the network entitlement; links open in your browser). It can only read files you add and write to the folder you choose. Originals are never modified." : {},
-    "Images in the chosen folders are added. Other files are ignored." : {},
-    "Importing" : {},
-    "Include images in subfolders" : {},
-    "Input: %@" : {},
-    "Insert a token" : {},
-    "Insert token" : {},
-    "Keep Both" : {},
-    "Keep Exporting" : {},
-    "Keyboard Shortcuts" : {},
-    "Known Limitations" : {},
-    "Loaded when Pixtamer opens and by “Reset to Default Settings”. Changing them does not alter the current batch." : {},
-    "Lossless" : {},
-    "Lossless: every pixel is kept. Quality doesn’t apply." : {},
-    "Lowercase letters, numbers and hyphens only, e.g. “Product Photo.JPG” → “product-photo.webp”." : {},
-    "Max height" : {},
-    "Max width" : {},
-    "Metadata" : {},
-    "More from the Maker" : {},
-    "Name" : {},
-    "New Preset" : {},
-    "New Preset from Current Settings" : {},
-    "New preset" : {},
-    "New preset from the current batch settings" : {},
-    "Next image" : {},
-    "Next image (→)" : {},
-    "No Exports Yet" : {},
-    "No Presets" : {},
-    "No images were found." : {},
-    "No limit" : {},
-    "No output yet" : {},
-    "No presets yet" : {},
-    "Not chosen" : {},
-    "Not exported yet" : {},
-    "Not processed" : {},
-    "Not processed because the export was cancelled." : {},
-    "Not saved" : {},
-    "Nothing to export" : {},
-    "Nothing to export (smaller than target)" : {},
-    "Nothing was exported" : {},
-    "Nothing was exported." : {},
-    "OK" : {},
-    "Off" : {},
-    "One source, every width you need, named consistently." : {},
-    "Only this list is cleared. Exported files are not affected." : {},
+    "Fit the window, or show actual pixels (large images are limited to %lld px)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "适合窗口，或按实际像素显示（大图限制为 %lld px）"
+          }
+        }
+      }
+    },
+    "Folder" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件夹"
+          }
+        }
+      }
+    },
+    "Format" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "格式"
+          }
+        }
+      }
+    },
+    "Format detection has not finished yet." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "格式检测尚未完成。"
+          }
+        }
+      }
+    },
+    "Formats on This Mac" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此 Mac 支持的格式"
+          }
+        }
+      }
+    },
+    "From %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "来自 %@"
+          }
+        }
+      }
+    },
+    "Height" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高度"
+          }
+        }
+      }
+    },
+    "Hide Export Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐藏导出设置"
+          }
+        }
+      }
+    },
+    "Higher keeps more detail. The size saved depends on each image." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "数值越高保留细节越多，实际节省的体积因图片而异。"
+          }
+        }
+      }
+    },
+    "If a file exists" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "若文件已存在"
+          }
+        }
+      }
+    },
+    "Ignored %@." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已忽略 %@。"
+          }
+        }
+      }
+    },
+    "Image queue" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "图片队列"
+          }
+        }
+      }
+    },
+    "Images are processed on this Mac. Pixtamer has no account, no analytics and no network access (the app is sandboxed without the network entitlement; links open in your browser). It can only read files you add and write to the folder you choose. Originals are never modified." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所有图片均在此 Mac 本地处理。Pixtamer 无需账号，不包含统计分析，也无网络访问权限（应用运行在无网络权限的沙盒中，链接仅在浏览器中打开）。它仅能读取你添加的文件，并写入你指定的文件夹，绝不修改原图。"
+          }
+        }
+      }
+    },
+    "Images in the chosen folders are added. Other files are ignored." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将添加所选文件夹中的图片，其他文件会被忽略。"
+          }
+        }
+      }
+    },
+    "Importing" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导入"
+          }
+        }
+      }
+    },
+    "Include images in subfolders" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "包含子文件夹中的图片"
+          }
+        }
+      }
+    },
+    "Input: %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "输入：%@"
+          }
+        }
+      }
+    },
+    "Insert a token" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "插入变量"
+          }
+        }
+      }
+    },
+    "Insert token" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "插入变量"
+          }
+        }
+      }
+    },
+    "Keep Both" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保留两者"
+          }
+        }
+      }
+    },
+    "Keep Exporting" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "继续导出"
+          }
+        }
+      }
+    },
+    "Keyboard Shortcuts" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "键盘快捷键"
+          }
+        }
+      }
+    },
+    "Known Limitations" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已知限制"
+          }
+        }
+      }
+    },
+    "Loaded when Pixtamer opens and by “Reset to Default Settings”. Changing them does not alter the current batch." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在打开 Pixtamer 或点击“还原为默认设置”时加载。更改这些设置不会影响当前批处理。"
+          }
+        }
+      }
+    },
+    "Lossless" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无损"
+          }
+        }
+      }
+    },
+    "Lossless: every pixel is kept. Quality doesn’t apply." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无损模式：保留每个像素，质量设置不生效。"
+          }
+        }
+      }
+    },
+    "Lowercase letters, numbers and hyphens only, e.g. “Product Photo.JPG” → “product-photo.webp”." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仅保留小写字母、数字和连字符，例如“Product Photo.JPG”→“product-photo.webp”。"
+          }
+        }
+      }
+    },
+    "Max height" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大高度"
+          }
+        }
+      }
+    },
+    "Max width" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大宽度"
+          }
+        }
+      }
+    },
+    "Metadata" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元数据"
+          }
+        }
+      }
+    },
+    "mightybench.com" : {
+      "shouldTranslate" : false
+    },
+    "More from the Maker" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "开发者的更多作品"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名称"
+          }
+        }
+      }
+    },
+    "New preset" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新建预设"
+          }
+        }
+      }
+    },
+    "New Preset" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新建预设"
+          }
+        }
+      }
+    },
+    "New Preset from Current Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "根据当前设置新建预设"
+          }
+        }
+      }
+    },
+    "New preset from the current batch settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "根据当前批处理设置新建预设"
+          }
+        }
+      }
+    },
+    "Next image" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下一张图片"
+          }
+        }
+      }
+    },
+    "Next image (→)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下一张图片 (→)"
+          }
+        }
+      }
+    },
+    "No Exports Yet" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "尚无导出记录"
+          }
+        }
+      }
+    },
+    "No images were found." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未找到图片。"
+          }
+        }
+      }
+    },
+    "No limit" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不限制"
+          }
+        }
+      }
+    },
+    "No output yet" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "尚无输出"
+          }
+        }
+      }
+    },
+    "No Presets" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无预设"
+          }
+        }
+      }
+    },
+    "No presets yet" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "尚无预设"
+          }
+        }
+      }
+    },
+    "Not chosen" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未选择"
+          }
+        }
+      }
+    },
+    "Not exported yet" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "尚未导出"
+          }
+        }
+      }
+    },
+    "Not processed" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未处理"
+          }
+        }
+      }
+    },
+    "Not processed because the export was cancelled." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "由于导出已取消，未进行处理。"
+          }
+        }
+      }
+    },
+    "Not saved" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未保存"
+          }
+        }
+      }
+    },
+    "Nothing to export" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无可导出内容"
+          }
+        }
+      }
+    },
+    "Nothing to export (smaller than target)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无可导出内容（小于目标尺寸）"
+          }
+        }
+      }
+    },
+    "Nothing was exported" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未导出任何文件"
+          }
+        }
+      }
+    },
+    "Nothing was exported." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未导出任何文件。"
+          }
+        }
+      }
+    },
+    "Off" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "好"
+          }
+        }
+      }
+    },
+    "One source, every width you need, named consistently." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一份原图，输出所需各种宽度，并统一规范命名。"
+          }
+        }
+      }
+    },
+    "Only this list is cleared. Exported files are not affected." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仅清除此列表，已导出的文件不受影响。"
+          }
+        }
+      }
+    },
     "Original" : {
-      "comment" : "The source image, as opposed to the exported result."
+      "comment" : "The source image, as opposed to the exported result.",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原图"
+          }
+        }
+      }
     },
-    "Original image" : {},
-    "Original name" : {},
-    "Originals are never changed. Nothing is uploaded." : {},
+    "Original image" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原始图片"
+          }
+        }
+      }
+    },
+    "Original name" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原始文件名"
+          }
+        }
+      }
+    },
+    "Originals are never changed. Nothing is uploaded." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "绝不修改原图，不上传任何内容。"
+          }
+        }
+      }
+    },
     "Output" : {
-      "comment" : "The exported result, as opposed to the original image."
+      "comment" : "The exported result, as opposed to the original image.",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "输出"
+          }
+        }
+      }
     },
-    "Output image" : {},
-    "Output — actual file" : {},
-    "Output — estimate" : {},
-    "Outputs are %@ larger than the originals. This is common for PNG photos or upscaled images." : {},
-    "PNG output is lossless; it does not reduce colours, so photos saved as PNG are often larger." : {},
-    "Partly failed" : {},
-    "Pause is not available; Cancel finishes or discards in-progress files safely." : {},
-    "Pixel dimensions stay the same." : {},
+    "Output — actual file" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "输出 — 实际文件"
+          }
+        }
+      }
+    },
+    "Output — estimate" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "输出 — 预估"
+          }
+        }
+      }
+    },
+    "Output image" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "输出图片"
+          }
+        }
+      }
+    },
+    "Outputs are %@ larger than the originals. This is common for PNG photos or upscaled images." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "输出文件比原图大 %@。PNG 照片或放大后的图片通常会出现此情况。"
+          }
+        }
+      }
+    },
+    "Partly failed" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "部分失败"
+          }
+        }
+      }
+    },
+    "Pause is not available; Cancel finishes or discards in-progress files safely." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不支持暂停；点击“取消”将安全完成或丢弃正在处理的文件。"
+          }
+        }
+      }
+    },
+    "Pixel dimensions stay the same." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保持像素尺寸不变。"
+          }
+        }
+      }
+    },
     "Pixtamer" : {
       "shouldTranslate" : false
     },
-    "Pixtamer Help" : {},
-    "Pixtamer Support" : {},
-    "Pixtamer is free and open source. For video, audio, PDFs and on-device AI as well as images, try MightyBench: 49 private tools in one Mac app." : {},
-    "Pixtamer keeps access to the last folder you chose so it is ready after relaunch. No other folders are accessible." : {},
-    "Pixtamer restored its data" : {},
-    "Planned output with the current settings" : {},
-    "Preserve aspect ratio" : {},
-    "Preset" : {},
-    "Preset name" : {},
-    "Presets" : {},
-    "Presets couldn’t be saved" : {},
-    "Presets store format, quality, size, naming, subfolder, metadata and collision settings." : {},
-    "Presets were saved by a newer version of Pixtamer. Changes won’t be saved." : {},
-    "Preview" : {},
-    "Preview Selected Image" : {},
-    "Preview selected image" : {},
-    "Preview…" : {},
-    "Previous / next image in preview" : {},
-    "Previous image" : {},
-    "Previous image (←)" : {},
-    "Privacy" : {},
-    "Privacy Policy" : {},
-    "Quality" : {},
-    "Reading images…" : {},
-    "Ready" : {},
-    "Recent Exports" : {},
-    "Recipe" : {},
-    "Remembered folder" : {},
-    "Remove Selected" : {},
-    "Remove all images from the queue (⇧⌘⌫). Files on disk are not touched." : {},
-    "Remove from Queue" : {},
-    "Remove selected images from the queue" : {},
-    "Remove selected images from the queue (⌘⌫). Files on disk are not touched." : {},
-    "Remove width %lld" : {},
-    "Rename" : {},
-    "Rename Preset" : {},
-    "Rename…" : {},
-    "Replace" : {},
-    "Replace %@?" : {},
-    "Replace the recipe in “%@”?" : {},
-    "Replace this preset’s recipe with the settings currently in the batch inspector" : {},
-    "Reset Settings" : {},
-    "Reset Settings to Defaults" : {},
-    "Reset all settings to defaults?" : {},
-    "Reset to Default Settings" : {},
-    "Reset to Defaults…" : {},
-    "Resize" : {},
-    "Responsive sizes" : {},
-    "Retry Failed (%lld)" : {},
-    "Retrying failed files…" : {},
-    "Reusable presets" : {},
-    "Runs only the files that failed, with the same settings and file names." : {},
-    "Safe and local" : {},
-    "Same size" : {},
-    "Save" : {},
-    "Save a recipe once and apply it to the next batch." : {},
-    "Save as Preset" : {},
-    "Save the current batch settings as a preset" : {},
-    "Save the current export settings to reuse them later." : {},
-    "Save these settings as a new preset" : {},
-    "Saved" : {},
-    "Saved to" : {},
-    "Save…" : {},
-    "Scales down to fit. Aspect ratio is always kept. Leave a field empty for no limit." : {},
-    "Select a Preset" : {},
-    "Selected Image" : {},
-    "Set as Default" : {},
-    "Settings" : {},
-    "Settings are stored on this Mac only. Pixtamer has no account, analytics or network access." : {},
-    "Settings couldn’t be saved" : {},
-    "Settings were damaged and have been reset to defaults." : {},
-    "Settings window" : {},
-    "Show" : {},
-    "Show %@ in Finder" : {},
-    "Show Export Settings" : {},
-    "Show Exported Files in Finder" : {},
-    "Show in Finder" : {},
-    "Show or hide export settings" : {},
-    "Size" : {},
-    "Skipped" : {},
-    "Source Code (MIT)" : {},
-    "Start Another Batch" : {},
-    "Start Export" : {},
-    "Start export" : {},
-    "Status" : {},
-    "Stop and Quit" : {},
-    "Stop the export and quit?" : {},
-    "Stretches each image to exactly this size." : {},
-    "Subfolder" : {},
-    "Subfolder name" : {},
-    "Suffix" : {},
-    "Suffix “%@”" : {},
-    "Support" : {},
-    "Template" : {},
-    "The files below were skipped. Nothing on disk was changed." : {},
-    "The preset will use the settings currently in the batch inspector: %@." : {},
-    "The width is added to each name, e.g. -960w." : {},
-    "These settings produce no output for this image (it is smaller than the requested size)." : {},
-    "Third-Party Notices" : {},
-    "Transparency" : {},
-    "Truncated JPEG/PNG files can still decode with grey areas. Pixtamer warns when a file looks incomplete." : {},
-    "Unavailable" : {},
-    "Update Preset" : {},
-    "Update from Current Settings…" : {},
-    "Updated %@" : {},
-    "Upscaling" : {},
-    "Use Current Batch Settings" : {},
-    "Use this recipe for new batches when Pixtamer opens" : {},
+    "Pixtamer Help" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixtamer 帮助"
+          }
+        }
+      }
+    },
+    "Pixtamer is free and open source. For video, audio, PDFs and on-device AI as well as images, try MightyBench: 49 private tools in one Mac app." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixtamer 免费且开源。除图片外，如需处理视频、音频、PDF 及本地 AI 功能，不妨试试 MightyBench：集 49 款隐私工具于一身的 Mac 应用。"
+          }
+        }
+      }
+    },
+    "Pixtamer keeps access to the last folder you chose so it is ready after relaunch. No other folders are accessible." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixtamer 会保留对上次所选文件夹的访问权限，方便重新打开后直接使用，不会访问其他任何文件夹。"
+          }
+        }
+      }
+    },
+    "Pixtamer restored its data" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixtamer 已恢复其数据"
+          }
+        }
+      }
+    },
+    "Pixtamer Support" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixtamer 支持"
+          }
+        }
+      }
+    },
+    "Planned output with the current settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按当前设置的计划输出"
+          }
+        }
+      }
+    },
+    "PNG output is lossless; it does not reduce colours, so photos saved as PNG are often larger." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PNG 输出为无损格式且不减少色彩，因此照片保存为 PNG 时体积通常会变大。"
+          }
+        }
+      }
+    },
+    "Preserve aspect ratio" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保持宽高比"
+          }
+        }
+      }
+    },
+    "Preset" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预设"
+          }
+        }
+      }
+    },
+    "Preset name" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预设名称"
+          }
+        }
+      }
+    },
+    "Presets" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预设"
+          }
+        }
+      }
+    },
+    "Presets couldn’t be saved" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法保存预设"
+          }
+        }
+      }
+    },
+    "Presets store format, quality, size, naming, subfolder, metadata and collision settings." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预设会保存格式、质量、尺寸、命名、子文件夹、元数据及重名处理设置。"
+          }
+        }
+      }
+    },
+    "Presets were saved by a newer version of Pixtamer. Changes won’t be saved." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预设由较新版本的 Pixtamer 保存，当前更改将不会被保存。"
+          }
+        }
+      }
+    },
+    "Preview" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预览"
+          }
+        }
+      }
+    },
+    "Preview selected image" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预览所选图片"
+          }
+        }
+      }
+    },
+    "Preview Selected Image" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预览所选图片"
+          }
+        }
+      }
+    },
+    "Preview…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预览…"
+          }
+        }
+      }
+    },
+    "Previous / next image in preview" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在预览中切换上一张 / 下一张图片"
+          }
+        }
+      }
+    },
+    "Previous image" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上一张图片"
+          }
+        }
+      }
+    },
+    "Previous image (←)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上一张图片 (←)"
+          }
+        }
+      }
+    },
+    "Privacy" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐私"
+          }
+        }
+      }
+    },
+    "Privacy Policy" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐私政策"
+          }
+        }
+      }
+    },
+    "px" : {
+      "shouldTranslate" : false
+    },
+    "Quality" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "质量"
+          }
+        }
+      }
+    },
+    "Reading images…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在读取图片…"
+          }
+        }
+      }
+    },
+    "Ready" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "就绪"
+          }
+        }
+      }
+    },
+    "Recent Exports" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近导出"
+          }
+        }
+      }
+    },
+    "Recipe" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "方案"
+          }
+        }
+      }
+    },
+    "Remembered folder" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "记住的文件夹"
+          }
+        }
+      }
+    },
+    "Remove all images from the queue (⇧⌘⌫). Files on disk are not touched." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从队列中移除所有图片 (⇧⌘⌫)。不会影响磁盘上的文件。"
+          }
+        }
+      }
+    },
+    "Remove from Queue" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从队列中移除"
+          }
+        }
+      }
+    },
+    "Remove Selected" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移除所选"
+          }
+        }
+      }
+    },
+    "Remove selected images from the queue" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从队列中移除所选图片"
+          }
+        }
+      }
+    },
+    "Remove selected images from the queue (⌘⌫). Files on disk are not touched." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从队列中移除所选图片 (⌘⌫)。不会影响磁盘上的文件。"
+          }
+        }
+      }
+    },
+    "Remove width %lld" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移除宽度 %lld"
+          }
+        }
+      }
+    },
+    "Rename" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重命名"
+          }
+        }
+      }
+    },
+    "Rename Preset" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重命名预设"
+          }
+        }
+      }
+    },
+    "Rename…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重命名…"
+          }
+        }
+      }
+    },
+    "Replace" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "替换"
+          }
+        }
+      }
+    },
+    "Replace %@?" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "替换 %@？"
+          }
+        }
+      }
+    },
+    "Replace the recipe in “%@”?" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "替换“%@”中的方案？"
+          }
+        }
+      }
+    },
+    "Replace this preset’s recipe with the settings currently in the batch inspector" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用当前批处理检查器中的设置替换此预设的方案"
+          }
+        }
+      }
+    },
+    "Reset all settings to defaults?" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将所有设置还原为默认值？"
+          }
+        }
+      }
+    },
+    "Reset Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "还原设置"
+          }
+        }
+      }
+    },
+    "Reset Settings to Defaults" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将设置还原为默认值"
+          }
+        }
+      }
+    },
+    "Reset to Default Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "还原为默认设置"
+          }
+        }
+      }
+    },
+    "Reset to Defaults…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "还原为默认值…"
+          }
+        }
+      }
+    },
+    "Resize" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "调整大小"
+          }
+        }
+      }
+    },
+    "Responsive sizes" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "响应式尺寸"
+          }
+        }
+      }
+    },
+    "Retry Failed (%lld)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重试失败项 (%lld)"
+          }
+        }
+      }
+    },
+    "Retrying failed files…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在重试失败的文件…"
+          }
+        }
+      }
+    },
+    "Reusable presets" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可复用预设"
+          }
+        }
+      }
+    },
+    "Runs only the files that failed, with the same settings and file names." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仅使用相同的设置和文件名重新处理失败的文件。"
+          }
+        }
+      }
+    },
+    "Safe and local" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "安全且本地化"
+          }
+        }
+      }
+    },
+    "Same size" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大小不变"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存"
+          }
+        }
+      }
+    },
+    "Save a recipe once and apply it to the next batch." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存一次方案，即可应用到下次批处理。"
+          }
+        }
+      }
+    },
+    "Save as Preset" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存为预设"
+          }
+        }
+      }
+    },
+    "Save the current batch settings as a preset" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将当前批处理设置保存为预设"
+          }
+        }
+      }
+    },
+    "Save the current export settings to reuse them later." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存当前导出设置以便日后复用。"
+          }
+        }
+      }
+    },
+    "Save these settings as a new preset" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将这些设置保存为新预设"
+          }
+        }
+      }
+    },
+    "Save…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存…"
+          }
+        }
+      }
+    },
+    "Saved" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已保存"
+          }
+        }
+      }
+    },
+    "Saved to" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存至"
+          }
+        }
+      }
+    },
+    "Scales down to fit. Aspect ratio is always kept. Leave a field empty for no limit." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "等比缩放以适应尺寸，始终保持宽高比。留空表示不限制。"
+          }
+        }
+      }
+    },
+    "Select a Preset" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择预设"
+          }
+        }
+      }
+    },
+    "Selected Image" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所选图片"
+          }
+        }
+      }
+    },
+    "Set as Default" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设为默认"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设置"
+          }
+        }
+      }
+    },
+    "Settings are stored on this Mac only. Pixtamer has no account, analytics or network access." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设置仅存储在此 Mac 本地。Pixtamer 无需账号，无统计分析，也无网络访问。"
+          }
+        }
+      }
+    },
+    "Settings couldn’t be saved" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法保存设置"
+          }
+        }
+      }
+    },
+    "Settings were damaged and have been reset to defaults." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设置文件已损坏，已还原为默认值。"
+          }
+        }
+      }
+    },
+    "Settings window" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设置窗口"
+          }
+        }
+      }
+    },
+    "Show" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示"
+          }
+        }
+      }
+    },
+    "Show %@ in Finder" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在访达中显示 %@"
+          }
+        }
+      }
+    },
+    "Show Export Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示导出设置"
+          }
+        }
+      }
+    },
+    "Show Exported Files in Finder" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在访达中显示导出的文件"
+          }
+        }
+      }
+    },
+    "Show in Finder" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在访达中显示"
+          }
+        }
+      }
+    },
+    "Show or hide export settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示或隐藏导出设置"
+          }
+        }
+      }
+    },
+    "Size" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大小"
+          }
+        }
+      }
+    },
+    "Skipped" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已跳过"
+          }
+        }
+      }
+    },
+    "Source Code (MIT)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "源代码 (MIT)"
+          }
+        }
+      }
+    },
+    "Start Another Batch" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "开始新的批处理"
+          }
+        }
+      }
+    },
+    "Start export" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "开始导出"
+          }
+        }
+      }
+    },
+    "Start Export" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "开始导出"
+          }
+        }
+      }
+    },
+    "Status" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "状态"
+          }
+        }
+      }
+    },
+    "Stop and Quit" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止并退出"
+          }
+        }
+      }
+    },
+    "Stop the export and quit?" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止导出并退出？"
+          }
+        }
+      }
+    },
+    "Stretches each image to exactly this size." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将每张图片拉伸至此精确尺寸。"
+          }
+        }
+      }
+    },
+    "Subfolder" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "子文件夹"
+          }
+        }
+      }
+    },
+    "Subfolder name" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "子文件夹名称"
+          }
+        }
+      }
+    },
+    "Suffix" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "后缀"
+          }
+        }
+      }
+    },
+    "Suffix “%@”" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "后缀“%@”"
+          }
+        }
+      }
+    },
+    "Support" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支持"
+          }
+        }
+      }
+    },
+    "Template" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模板"
+          }
+        }
+      }
+    },
+    "the export folder" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出文件夹"
+          }
+        }
+      }
+    },
+    "The files below were skipped. Nothing on disk was changed." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "以下文件已跳过，磁盘上的文件未作任何更改。"
+          }
+        }
+      }
+    },
+    "The preset will use the settings currently in the batch inspector: %@." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此预设将使用当前批处理检查器中的设置：%@。"
+          }
+        }
+      }
+    },
+    "The width is added to each name, e.g. -960w." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件名中会自动添加宽度标识，例如 -960w。"
+          }
+        }
+      }
+    },
+    "These settings produce no output for this image (it is smaller than the requested size)." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "当前设置不会为此图片生成输出（原图小于目标尺寸）。"
+          }
+        }
+      }
+    },
+    "Third-Party Notices" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第三方声明"
+          }
+        }
+      }
+    },
+    "to" : {
+      "comment" : "Read by VoiceOver between the original size and the exported size.",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "至"
+          }
+        }
+      }
+    },
+    "Transparency" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "透明度"
+          }
+        }
+      }
+    },
+    "Truncated JPEG/PNG files can still decode with grey areas. Pixtamer warns when a file looks incomplete." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "截断的 JPEG/PNG 文件仍可能解码并出现灰色区域。文件疑似不完整时，Pixtamer 会发出警告。"
+          }
+        }
+      }
+    },
+    "Unavailable" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不可用"
+          }
+        }
+      }
+    },
+    "Update from Current Settings…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从当前设置更新…"
+          }
+        }
+      }
+    },
+    "Update Preset" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更新预设"
+          }
+        }
+      }
+    },
+    "Updated %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已更新 %@"
+          }
+        }
+      }
+    },
+    "Upscaling" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "放大"
+          }
+        }
+      }
+    },
+    "Use Current Batch Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用当前批处理设置"
+          }
+        }
+      }
+    },
+    "Use this recipe for new batches when Pixtamer opens" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开 Pixtamer 时对新建批处理使用此方案"
+          }
+        }
+      }
+    },
     "Version %@ (%@)" : {
       "localizations" : {
         "en" : {
@@ -613,64 +3447,155 @@
             "state" : "new",
             "value" : "Version %1$@ (%2$@)"
           }
-        }
-      }
-    },
-    "Waiting" : {},
-    "Warning" : {},
-    "Web-safe names" : {},
-    "WebP export removes all metadata and converts colours to sRGB (the bundled encoder cannot embed profiles)." : {},
-    "When exporting" : {},
-    "When on, outputs are never larger than the source. Sizes that would need upscaling are skipped and reported." : {},
-    "Width" : {},
-    "Width to add, in pixels" : {},
-    "With the current settings every output would be skipped (for example, all images are smaller than the requested sizes and upscaling is off)." : {},
-    "Working…" : {},
-    "Your changes are kept until you quit. (%@)" : {},
-    "Your images are processed on this Mac. No account, no upload." : {},
-    "You’re asked for a folder on the first export after launch. Pixtamer keeps no access to folders after you quit." : {},
-    "Zoom" : {},
-    "e.g. 1280" : {},
-    "mightybench.com" : {
-      "shouldTranslate" : false
-    },
-    "px" : {
-      "shouldTranslate" : false
-    },
-    "the export folder" : {},
-    "to" : {
-      "comment" : "Read by VoiceOver between the original size and the exported size."
-    },
-    "{name}-{width}w" : {
-      "shouldTranslate" : false
-    },
-    "“%@” exports %@, which this Mac can’t write. Its other settings were applied; choose another format." : {
-      "localizations" : {
-        "en" : {
+        },
+        "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "“%1$@” exports %2$@, which this Mac can’t write. Its other settings were applied; choose another format."
+            "state" : "translated",
+            "value" : "版本 %1$@ (%2$@)"
           }
         }
       }
     },
-    "“%@” isn’t a width between 1 and %@." : {
+    "Waiting" : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "“%1$@” isn’t a width between 1 and %2$@."
+            "state" : "translated",
+            "value" : "等待中"
           }
         }
       }
     },
-    "•" : {
-      "shouldTranslate" : false
+    "Warning" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "警告"
+          }
+        }
+      }
     },
-    "…" : {
-      "shouldTranslate" : false
+    "Web-safe names" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "网页安全文件名"
+          }
+        }
+      }
     },
-    "⌘Y or Space" : {}
+    "WebP export removes all metadata and converts colours to sRGB (the bundled encoder cannot embed profiles)." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出 WebP 会移除所有元数据并将色彩转换为 sRGB（内置编码器无法嵌入色彩配置文件）。"
+          }
+        }
+      }
+    },
+    "When exporting" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导出时"
+          }
+        }
+      }
+    },
+    "When on, outputs are never larger than the source. Sizes that would need upscaling are skipped and reported." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "开启后，输出尺寸绝不会大于原图。需要放大的尺寸将被跳过并报告。"
+          }
+        }
+      }
+    },
+    "Width" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "宽度"
+          }
+        }
+      }
+    },
+    "Width to add, in pixels" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "要添加的宽度（像素）"
+          }
+        }
+      }
+    },
+    "With the current settings every output would be skipped (for example, all images are smaller than the requested sizes and upscaling is off)." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "当前设置下所有输出都将被跳过（例如所有图片均小于目标尺寸，且未开启放大）。"
+          }
+        }
+      }
+    },
+    "Working…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在处理…"
+          }
+        }
+      }
+    },
+    "You’re asked for a folder on the first export after launch. Pixtamer keeps no access to folders after you quit." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "启动后首次导出时会要求选择文件夹。退出后，Pixtamer 不保留任何文件夹的访问权限。"
+          }
+        }
+      }
+    },
+    "Your changes are kept until you quit. (%@)" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的更改将保留至退出应用。(%@)"
+          }
+        }
+      }
+    },
+    "Your images are processed on this Mac. No account, no upload." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "图片均在此 Mac 本地处理。无需账号，绝不上传。"
+          }
+        }
+      }
+    },
+    "Zoom" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "缩放"
+          }
+        }
+      }
+    }
   },
   "version" : "1.0"
 }
